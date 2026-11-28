@@ -1,7 +1,13 @@
 # The World in One Day — 27 November 2026
 
+[![make.fun · news-image-20261127](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![rank](https://make.fun/badge/news-image-20261127/aimisi1/news-image-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![reward](https://make.fun/badge/news-image-20261127/aimisi1/news-image-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+
 Entry for the make.fun bounty **news-image-20261127**:
 "Sum up 27 November's world news in one image."
+See the bounty at [make.fun](https://make.fun/bounty/news-image-20261127).
+Referral code: `h32fbk68`.
 
 ## What it is
 
@@ -17,6 +23,12 @@ four more major stories, and 45 further stories from every region —
 `/output/entry.png` (or `$MAKEFUN_OUTPUT_DIR/entry.png`) and verifies
 the copy is a complete PNG of the same size. Standard
 library only, no network, deterministic — two runs write identical bytes.
+
+Run it with:
+
+```
+MAKEFUN_OUTPUT_DIR=out python3 main.py
+```
 
 ## Owner
 
